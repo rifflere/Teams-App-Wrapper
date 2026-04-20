@@ -14,12 +14,12 @@
         "outline": "outline.png"
     },
     "name": {
-        "short": "Teams-App-Wrapper${{APP_NAME_SUFFIX}}",
-        "full": "Full name for Teams-App-Wrapper"
+        "short": "Mood Color Picker",
+        "full": "Mood Color Picker"
     },
     "description": {
-        "short": "Short description of Teams-App-Wrapper",
-        "full": "Full description of Teams-App-Wrapper"
+        "short": "A simple vibe-coded app that lets you generate a color based on your mood.",
+        "full": "A simple vibe-coded app that lets you generate a color based on your mood."
     },
     "accentColor": "#FFFFFF",
     "supportsChannelFeatures": "tier1",
