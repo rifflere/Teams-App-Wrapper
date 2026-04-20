@@ -29,8 +29,8 @@
         {
             "entityId": "index0",
             "name": "Home",
-            "contentUrl": "${{TAB_ENDPOINT}}/tabs/home",
-            "websiteUrl": "${{TAB_ENDPOINT}}/tabs/home",
+            "contentUrl": "https://auglebobaugles.github.io/mood-color-picker/",
+            "websiteUrl": "https://auglebobaugles.github.io/mood-color-picker/",
             "scopes": [
                 "personal",
                 "groupChat",
@@ -43,6 +43,6 @@
         "messageTeamMembers"
     ],
     "validDomains": [
-        "${{TAB_DOMAIN}}"
+        "auglebobaugles.github.io/mood-color-picker/"
     ]
 }
